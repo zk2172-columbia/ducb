@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ducb-core"
+version = "0.0.1"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+train = ["numpy==2.2.6", "torch==2.10.0", "transformers==4.57.6", "trl==0.29.1", "peft==0.18.1", "accelerate==1.13.0", "datasets==4.8.4"]
+
+[project.scripts]
+ducb-prepare-helpsteer3 = "src.data.processors.helpsteer3:main"
+ducb-run = "src.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

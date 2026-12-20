@@ -1,0 +1,19 @@
+{
+  "sampler": "ducb",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "seed": 42,
+  "steps": 1000,
+  "horizon": 1000,
+  "batch_size": 1,
+  "accumulation_steps": 16,
+  "learning_rate": 5e-05,
+  "max_length": 4096,
+  "eval_steps": 100,
+  "dpo_beta": 0.1,
+  "ducb_eps": 1.0,
+  "precision": "bf16",
+  "reference_first": true,
+  "dataset": "helpsteer3",
+  "data_dir": "data/helpsteer3",
+  "output_dir": "outputs/helpsteer3-qwen25-3b-ducb-seed42"
+}
